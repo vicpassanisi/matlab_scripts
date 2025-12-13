@@ -237,7 +237,7 @@ end
 %% Segment telomeres (3D from channel 3)
 
 % Deconvolve telomere channel with PSF
-telmask = deconvlucy(real3_rescale,PSF,20);
+telmask = deconvlucy(real3_rescale,PSF,10);
 
 % Use top-hat filtering slice-by-slice to enhance puncta
 for i = 1:stackSizeZ
